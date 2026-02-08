@@ -1,0 +1,13 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Claude local settings (personal preferences, not shared)
+.claude/settings.local.json
+CLAUDE.local.md
